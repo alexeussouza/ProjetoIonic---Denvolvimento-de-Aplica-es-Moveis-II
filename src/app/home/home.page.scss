@@ -1,0 +1,42 @@
+.page-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.input-row {
+  margin-bottom: 16px;
+  align-items: center;
+}
+
+ion-input.input-tarefa {
+  width: 100%;
+}
+
+.input-tarefa {
+  width: 100%;
+
+  padding: 12px;
+  border: 2px solid #3880ff; /* cor azul padrão do Ionic */
+  border-radius: 8px;
+  background-color: #f4f4f4;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+.input-tarefa:focus-within {
+  border-color: #3dc2ff; /* azul claro ao focar */
+  background-color: #ffffff;
+}
+
+
+/* Estilo zebra */
+ion-item.zebra {
+  --background: #f2f2f2;
+}
+
+ion-content {
+  --background: #f2f2f2;
+}
+
+
